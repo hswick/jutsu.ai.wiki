@@ -10,7 +10,7 @@ jutsu.ai also provides some convenient global variables that can be accessed in 
 :sgd => stochastic gradient descent
 ```
 
-You can find a list of these options here
+You can find a list of these options [here](https://github.com/hswick/jutsu.ai/wiki/Provided-jutsu.ai-config-options)
 
 jutsu.ai configurations accept a vector of keywords paired to a piece of data. The configuration can be broken down into three pieces. The header, body, and footer. The minimal configuration allowable is the body. The way jutsu.ai splits a configuration vector is by the special :layers keyword. The header begins before the :layers keyword, the body is the data associated with the :layers keyword, and the footer is after the layers keyword. Therefore a :layers keyword is required for a jutsu.ai config. Or else it will throw an error.
 
