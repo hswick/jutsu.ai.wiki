@@ -10,6 +10,9 @@ This page specifies the different layer types that can be used and their functio
 ;;Restricted Boltzmann Machine layer
 :rbm (fn [] ...)
 
+;;Bidirectional RNN layer
+:graves-bidirectional-lstm (fn [] ...)
+
 ;;Default RNN layer
 :graves-lstm (fn [] ...)
 
@@ -30,3 +33,4 @@ This page specifies the different layer types that can be used and their functio
 ;;Local response normalization layer
 :local-response-normalization (fn [] ...)
 ```
+
