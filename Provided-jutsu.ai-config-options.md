@@ -20,5 +20,7 @@ These keywords can be placed in a config and jutsu.ai will translate them to be 
    :pooling-type-max (SubsamplingLayer$PoolingType/MAX)
    :distribution (WeightInit/DISTRIBUTION)
    :renormalize-l2-per-layer (GradientNormalization/RenormalizeL2PerLayer)
+   :workspace-single (WorkspaceMode/SINGLE)
+   :workspace-separate (WorkspaceMode/SEPARATE)
    :step (LearningRatePolicy/Step)})
 ```
